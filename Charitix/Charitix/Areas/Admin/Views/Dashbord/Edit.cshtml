@@ -1,0 +1,65 @@
+﻿@model Data_Modal.Admin.Adminer
+@{
+    ViewData["Title"] = "Edit Donation Campaign";
+}
+
+<h2 class="mt-4">Edit Donation Campaign</h2>
+
+<form asp-area="Admin" asp-controller="Dashbord" asp-action="Edit" method="post" enctype="multipart/form-data">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="mb-3">
+        <label asp-for="Category" class="form-label">Category</label>
+        <input asp-for="Category" class="form-control" placeholder="Food, Education, Water..." />
+        <span asp-validation-for="Category" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Heading" class="form-label">Heading</label>
+        <input asp-for="Heading" class="form-control" placeholder="Gift an Education… Make a Life Better!" />
+        <span asp-validation-for="Heading" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label">Description</label>
+        <textarea asp-for="Description" class="form-control" rows="4"></textarea>
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Current Image</label><br />
+        @if (Model.ImageData != null)
+        {
+            var base64 = Convert.ToBase64String(Model.ImageData);
+            var imgSrc = String.Format("data:image/png;base64,{0}", base64);
+            <img src="@imgSrc" alt="Campaign Image" style="width:200px; height:150px; object-fit:cover; border-radius:10px;" />
+        }
+        else
+        {
+            <p>No image uploaded</p>
+        }
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Upload New Image (Optional)</label>
+        <input type="file" class="form-control" name="ImageFile" accept="image/*" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="TargetAmount" class="form-label">Target Amount</label>
+        <input asp-for="TargetAmount" type="number" class="form-control" />
+        <span asp-validation-for="TargetAmount" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="RaisedAmount" class="form-label">Raised Amount (Optional)</label>
+        <input asp-for="RaisedAmount" type="number" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-success">Update Campaign</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

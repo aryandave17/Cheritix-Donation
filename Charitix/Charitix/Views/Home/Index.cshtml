@@ -1,0 +1,518 @@
+﻿@model IEnumerable<Data_Modal.Admin.Adminer>
+
+
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="~/css/Style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    
+
+    @* FontStyle *@
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+
+
+</head>
+<body>
+
+    @*---------------------------- Section-1------------------------------- *@
+
+    <section>
+        <div class="Main-1">
+            <div class="bg1"></div>
+            <div class="bg2"></div>
+            <div class="bg3"></div>
+
+            <!-- Heading -->
+            <div class="inner-1">
+                <h6>WE ARE ALWAYS OPEN FOR CHILDREN</h6>
+                <h1>Give a Helping Hand to <br /> Those who Need It</h1>
+            </div>
+
+            <!-- Map Overlay Image -->
+            <div class="map-overlay">
+                <img src="@Url.Content("~/Images/home-1_slider-2_3map.png")" alt="Map Image">
+            </div>
+
+            <div class="shade">
+                <img src="@Url.Content("~/images/home-1_slider-1_1.png")" alt="Map Image">
+            </div>
+
+        </div>
+    </section>
+
+    @*---------------------------- Section-2------------------------------- *@
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-start">
+
+                <!-- Left Side -->
+                <div class="col-md-5 mb-4">
+                    <h2 class="mb-4">Connects Nonprofits, Donors, & Companies in Every Country</h2>
+                    <a href="#" class="btn btn-outline-warning btn-lg">Donate Now</a>
+                </div>
+
+                <!-- Right Side -->
+                <div class="col-md-7">
+                    <div class="row g-3">
+
+                        <div class="col-md-6">
+                            <div class="card h-100 shadow-sm">
+                                <div class="card-body d-flex">
+                                    <img src="~/Images/icon-box_05.png" alt="Healthy Food" class="me-3" width="50" height="50">
+                                    <div>
+                                        <h5 class="card-title">Healthy Food</h5>
+                                        <p class="card-text">We help local nonprofits access the funding, tools, training, and support they need to become more.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card h-100 shadow-sm">
+                                <div class="card-body d-flex">
+                                    <img src="~/Images/icon-box_06.png" alt="Clean Water" class="me-3" width="50" height="50">
+                                    <div>
+                                        <h5 class="card-title">Clean Water</h5>
+                                        <p class="card-text">We help local nonprofits access the funding, tools, training, and support they need to become more.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card h-100 shadow-sm">
+                                <div class="card-body d-flex">
+                                    <img src="~/Images/icon-box_07.png" alt="Medical Help" class="me-3" width="50" height="50">
+                                    <div>
+                                        <h5 class="card-title">Medical Help</h5>
+                                        <p class="card-text">We help local nonprofits access the funding, tools, training, and support they need to become more.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card h-100 shadow-sm">
+                                <div class="card-body d-flex">
+                                    <img src="~/Images/icon-box_08.png" alt="Education" class="me-3" width="50" height="50">
+                                    <div>
+                                        <h5 class="card-title">Education</h5>
+                                        <p class="card-text">We help local nonprofits access the funding, tools, training, and support they need to become more.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    @*---------------------------- Section-3------------------------------- *@
+
+    <div class="container py-5">
+        <div class="row align-items-center  gx-5">
+
+            <div class="col-md-6 position-relative text-white">
+
+                <!-- Background Image Fixed Size -->
+                <img src="~/Images/home-1_01-1.png"
+                     class="img-fluid rounded"
+                     style="width:651px; height:600px; object-fit:cover;"
+                     alt="Main Image"
+                     data-aos="fade-down">
+                
+
+                <!-- Overlay Image + Text -->
+                <div class="position-absolute bottom-0 start-50 translate-middle-x text-center mb-4" data-aos="zoom-in">
+                    <img src="~/Images/home-1_01-2.png"
+                         style="width:600px; height:600px; object-fit:cover;"
+                         alt="Overlay Image">
+
+                </div>
+                <div class="position-absolute" style="top: 60%; left: 20%; color: white;" data-aos="fade-up">
+                    <h4 class="fw-bold">255 300+ Children in Africa</h4>
+                    <p class="mb-3">Need School</p>
+                    <a href="#" class="btn btn-underline">Become a Volunteer</a>
+                </div>
+
+            </div>
+
+
+
+            <!-- Right Side -->
+            <div class="col-md-6 mt-4 mt-md-0">
+                <h5 class="fw-bold font">Safe + Easy Donations</h5>
+                <h2 class="fw-bold mb-3">Helping Today. Helping Tomorrow</h2>
+                <p class="mb-4">
+                    BigHearts is the largest global crowdfunding community connecting nonprofits,
+                    donors, and companies in nearly every country. We help nonprofits from
+                    Afghanistan to Zimbabwe (and hundreds of places in between) access the tools,
+                    training, and support they need to be more effective and make our world a
+                    better place.
+                </p>
+
+                <!-- Buttons -->
+                <div class="d-flex gap-3">
+                    <a href="#" class="btn btn-warning change">Learn More</a>
+                    <a href="#" class="btn d-flex align-items-center">
+                        Our Volunteers <i class="fas fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   @*---------------------------- Section-4------------------------------- *@ 
+
+ <div class="cards-row mt-4">
+        <!-- Card 1 -->
+        <div class="custom-card">
+            <img src="~/Images/pexels-1.jpg" alt="Volunteer Image 1">
+            <div class="overlay">
+                <i class="fas fa-hands-helping"></i>
+                <h3 class="fw-bold">Food & Water Charity</h3>
+                <p>BigHearts is the largest global crowdfunding community connecting nonprofits, donors, and companies in nearly every country. We help nonprofits from Afghanistanworld</p>
+            </div>
+            <button class="btn-close-custom">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="custom-card">
+            <img src="~/Images/pexels-2.jpg" alt="Volunteer Image 2">
+            <div class="overlay">
+                <i class="fas fa-gift"></i>
+                <h3 class="fw-bold">Become a Volunteer</h3>
+                <p>BigHearts is the largest global crowdfunding community connecting nonprofits, donors, and companies in nearly every country. We help nonprofits from Afghanistanworld</p>
+            </div>
+            <button class="btn-close-custom">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <!-- Card 3 (lower) -->
+        <div class="custom-card card-lower">
+            <img src="~/Images/pexels-3.jpg" alt="Volunteer Image 3">
+            <div class="overlay">
+                <i class="fas fa-hands-helping"></i>
+                <h3 class="fw-bold">Send a Gift for Children</h3>
+                <p>BigHearts is the largest global crowdfunding community connecting nonprofits, donors, and companies in nearly every country. We help nonprofits from Afghanistanworld</p>
+            </div>
+            <button class="btn-close-custom">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </div>
+
+    @*---------------------------- Section-5------------------------------- *@ 
+
+
+    <div class="container-fluid mt-4 px-0">
+        <div class="row g-0">
+            <div class="col-2">
+                <div class="hover-card">
+                    <img src="~/Images/partners_01.png" alt="">
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="hover-card">
+                    <img src="~/Images/partners_02.png" alt="">
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="hover-card">
+                    <img src="~/Images/partners_03.png" alt="">
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="hover-card">
+                    <img src="~/Images/partners_04.png" alt="">
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="hover-card">
+                    <img src="~/Images/partners_05.png" alt="">
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="hover-card">
+                    <img src="~/Images/partners_06.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @*---------------------------- Donation crud card style ------------------------------- *@ 
+     @*----------------------------Food Donation Card------------------------------- *@ 
+
+     <div class="scroll-row d-flex">
+        @foreach (var item in Model)
+        {
+            <div class="card donation-card me-3">
+
+                <!-- Image -->
+                @if (item.ImageData != null)
+                {
+                    var base64 = Convert.ToBase64String(item.ImageData);
+                    var imgSrc = String.Format("data:image/png;base64,{0}", base64);
+                    <img src="@imgSrc" class="card-img-top" alt="@item.Category" />
+                }
+                else
+                {
+                    <img src="~/Images/donation-5.jpg" class="card-img-top" alt="@item.Category" />
+                }
+
+                <div class="card-body">
+                    <span class="badge bg-danger position-absolute top-0 start-0 m-2 px-3 py-1">@item.Category</span>
+                    <h5 class="card-title fw-bold">@item.Heading</h5>
+                    <p>@item.Description</p>
+
+                    @{
+                        int progress = item.TargetAmount > 0
+                        ? (int)((item.RaisedAmount * 100) / item.TargetAmount)
+                        : 0;
+                    }
+                    <div class="progress mb-2" style="height:8px;">
+                        <div class="progress-bar bg-warning" role="progressbar"
+                             style="width:@progress%;" aria-valuenow="@progress" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+
+                    <small>@progress% donated</small>
+
+                    <div class="d-flex justify-content-between mt-3 mb-3">
+                        <div><strong>Goal:</strong> ₹@item.TargetAmount</div>
+                        <div><strong>Raised:</strong> ₹@item.RaisedAmount</div>
+                        <div><strong>To Go:</strong> ₹@(item.TargetAmount - item.RaisedAmount)</div>
+                    </div>
+
+                    <!-- Donate Button with Login Check -->
+                    @if (User.Identity.IsAuthenticated)
+                    {
+                        <a asp-controller="Donation" asp-action="Create" asp-route-category="@item.Category"
+                           class="btn btn-success w-100">Donate Now</a>
+                    }
+                    else
+                    {
+                        <a asp-controller="Charitix" asp-action="Login"
+                           class="btn btn-warning w-100">Login to Donate</a>
+                    }
+                </div>
+            </div>
+        }
+    </div>
+
+
+    @* ---------------------section -7------------------------------ *@
+
+
+    <div class="container my-5">
+        <div class="row align-items-center">
+            <!-- Left Side: Mission -->
+            <div class="col-md-6">
+                <h3 class="fw-bold text">Always Open</h3>
+                <p>
+                    Listen, Act, Learn. Repeat<br>
+                    BigHearts is the largest global crowdfunding community connecting nonprofits, donors, and companies in nearly every country.
+                    We help nonprofits from Afghanistan to Zimbabwe (and hundreds of places in between) access.
+                </p>
+
+                <div class="row text-center mt-4">
+                    <div class="col-4">
+                        <h4 class="text">25%</h4>
+                        <p>kids need help</p>
+                    </div>
+                    <div class="col-4">
+                        <h4 class="text">$150k</h4>
+                        <p>raised now</p>
+                    </div>
+                    <div class="col-4">
+                        <h4 class="text">75k+</h4>
+                        <p>volunteers</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Image -->
+            <div class="col-md-6 d-flex align-items-center">
+                <img src="~/Images/portfolio_11-1170x670.jpg" class="img-fluid rounded" alt="Mission Image" style="object-fit: cover; width:100%; height:100%;">
+            </div>
+        </div>
+    </div>
+
+    @* ---------------------section-8------------------------------ *@
+
+    <div class="container my-5">
+        <div class="row align-items-center">
+            <!-- Left Side: Image -->
+            <div class="col-md-6">
+                <img src="~/Images/our-mission_03.png" class="img-fluid rounded" alt="Volunteer Image" style="object-fit: cover; width:100%; height:100%;">
+            </div>
+
+            <!-- Right Side: Boxes -->
+            <div class="col-md-6">
+                <h2 class="fw-bold mb-4" style="font-family: 'Amatic SC', cursive;color:orangered; font-size:50px;">Become a Volunteer</h2>
+
+                <div class="volunteer-box mb-3">
+                    <h4>Why We Need You</h4>
+                    <p>Donor satisfaction is guaranteed</p>
+                </div>
+
+                <div class="volunteer-box mb-3">
+                    <h4>We help nonprofits become more effective</h4>
+                    <p>Providing tools, training, and support</p>
+                </div>
+
+                <div class="volunteer-box mb-3">
+                    <h4>We’re quick and nimble. We’re truly global</h4>
+                    <p>Reach wherever help is needed</p>
+                </div>
+
+                <div class="volunteer-box">
+                    <h4>We help companies give well</h4>
+                    <p>Connecting businesses with meaningful causes</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @* ---------------------section-9------------------------------ *@
+
+    <div class="container my-5">
+        <div class="row">
+            <!-- Left Side 40% -->
+            <div class="col-lg-5">
+                <h2 class="fw-bold text-warning mb-3">Testimonials</h2>
+                <h4 class="mb-3">What People Say About Our Company</h4>
+                <p>We continually experiment. We fail quickly and productively. We use data and feedback to guide our course.</p>
+                <button class="btn btn-warning mt-3">All Testimonials</button>
+            </div>
+
+            <!-- Right Side 60% -->
+            <div class="col-lg-7">
+                <!-- Card 1 -->
+                <div class="testimonial-card d-flex align-items-start mb-4 p-3 shadow-sm rounded">
+                    <div class="icon me-3">
+                        <i class="fas fa-quote-left fa-2x text-warning"></i>
+                    </div>
+                    <p class="mb-0">“At auctor urna nun id cursus metus convallis aliquam posuere eleifend. Dictum fusce ut placerat orci nulla. Dictum fusce ut placerat orci nulla eleifend.”</p>
+                    <div class="d-flex align-items-center mt-2">
+                        <img src="~/Images/testimonials_04-80x80.jpg" class="rounded-circle me-3" style="width:50px; height:50px; object-fit: cover;" alt="Volunteer">
+                        <div>
+                            <h6 class="mb-0 fw-bold">John Doe</h6>
+                            <small>Volunteer</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="testimonial-card d-flex align-items-start p-3 shadow-sm rounded">
+                    <div class="icon me-3">
+                        <i class="fas fa-quote-left fa-2x text-warning"></i>
+                    </div>
+                    <div>
+                        <p class="mb-3">“At auctor urna nun id cursus metus convallis aliquam posuere eleifend. Dictum fusce ut placerat orci nulla. Dictum fusce ut placerat orci nulla eleifend.”</p>
+
+                        <div class="d-flex align-items-center mt-2">
+                            <img src="~/Images/testimonials_03-80x80.jpg" class="rounded-circle me-3" style="width:50px; height:50px; object-fit: cover;" alt="Volunteer">
+                            <div>
+                                <h6 class="mb-0 fw-bold">John Doe</h6>
+                                <small>Volunteer</small>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center mt-2">
+                            <img src="~/Images/testimonials_02-2-80x80.jpg" class="rounded-circle me-3" style="width:50px; height:50px; object-fit: cover;" alt="Volunteer">
+                            <div>
+                                <h6 class="mb-0 fw-bold">John Doe</h6>
+                                <small>Volunteer</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    @* ---------------------section-10------------------------------ *@
+
+    <div class="image-row">
+        <img src="~/Images/portfolio_five1.jpg" alt="Image 1">
+        <img src="~/Images/portfolio_five2.jpg" alt="Image 2">
+        <img src="~/Images/portfolio_five3.jpg" alt="Image 3">
+        <img src="~/Images/portfolio_five4.jpg" alt="Image 4">
+        <img src="~/Images/portfolio_five5.jpg" alt="Image 5">
+    </div>
+
+    @* ---------------------section-11------------------------------ *@
+
+    <section class="news-section py-5">
+        <div class="container text-center"> 
+            <h4 class="text-uppercase text-warning"
+                style="font-family: 'Amatic SC', sans-serif; font-size: 50px;">
+                What's New
+            </h4>
+            <h2 class="fw-bold mb-5">Read Our Latest News</h2>
+
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-4">
+                    <div class="news-card">
+                        <img src="~/Images/blog_01-1170x935.jpg" class="img-fluid rounded" alt="News 1">
+                        <p class="news-date mt-3">August 25, 2020</p>
+                        <h5 class="news-title">Take Your Online Donation to the Next Level!</h5>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-4">
+                    <div class="news-card">
+                        <img src="~/Images/blog_02-1170x935.jpg" class="img-fluid rounded" alt="News 2">
+                        <p class="news-date mt-3">September 10, 2020</p>
+                        <h5 class="news-title">Helping Hands are Better Together</h5>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-4">
+                    <div class="news-card">
+                        <img src="~/Images/blog_03-1170x935.jpg" class="img-fluid rounded" alt="News 3">
+                        <p class="news-date mt-3">October 5, 2020</p>
+                        <h5 class="news-title">Your Little Support Makes a Big Difference</h5>
+                    </div>
+                </div>
+            </div>
+            <button class="btn btn-outline-warning">All News</button>
+        </div>
+        
+    </section>
+
+    @*---------------------- Footer---------------------------- *@
+
+
+
+
+
+</body>
+</html>
+
+

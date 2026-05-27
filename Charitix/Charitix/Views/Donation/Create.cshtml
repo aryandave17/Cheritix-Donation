@@ -1,0 +1,197 @@
+﻿@model Data_Modal.Donation_Field.Donation
+@{
+    ViewData["Title"] = "Donate";
+}
+
+<!-- Quicksand Font -->
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+<!-- Hero Section -->
+<section class="hero-section vh-100 d-flex align-items-center justify-content-center text-center"
+         style="background-image: url('@Url.Content("~/Images/pagetitle_donation.jpg")'); background-size: cover; background-position: center;">
+
+    <div class="text-white">
+        <h1 class="display-3 fw-bold">Little Help That Goes a Long Way</h1>
+    </div>
+</section>
+
+<!-- Main Content Section -->
+<div class="container my-5">
+    <div class="row g-4">
+
+        <!-- Left Side (Image + Form) -->
+        <div class="col-lg-8 position-relative">
+            <!-- Main Image -->
+            <img src="~/Images/donation-1.jpg" class="img-fluid rounded" alt="Donation Image">
+
+            <!-- Donation Form (overlayed a little above bottom) -->
+            <div class="donation-form p-4 bg-white shadow rounded " style="bottom: -50px; left: 50% ; width: 80%; max-width: 900px;">
+      
+                <!-- Top Info -->
+                <div class="mb-3 text-center">
+                    <h2 class="mb-4 col ">Donate for @ViewBag.Category</h2>
+                    <h4 class="fw-bold mb-1">Gift an Education… Make a Life Better!</h4>
+                    <p class="mb-1 text-success">$30,095 of $20,000 raised</p>
+                    <small class="text-muted">
+                        <i class="fas fa-info-circle me-1"></i>
+                        Notice: Test mode is enabled. While in test mode no live donations are processed.
+                    </small>
+                </div>
+
+                <form asp-action="Create" method="post">
+                    <input type="hidden" asp-for="Category" value="@ViewBag.Category" />
+
+                    <div class="mb-3">
+                        <label class="form-label">First Name</label>
+                        <input asp-for="FirstName" class="form-control" required />
+                        <span asp-validation-for="FirstName" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Last Name</label>
+                        <input asp-for="LastName" class="form-control" required />
+                        <span asp-validation-for="LastName" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input asp-for="Email" type="email" class="form-control" required />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Amount</label>
+                        <input asp-for="Amount" type="number" class="form-control" required />
+                        <span asp-validation-for="Amount" class="text-danger"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-success w-100">Donate</button>
+                </form>
+            </div>
+        </div>
+
+        <div style="flex: 0 0 30%; max-width: 30%;">
+            <div class="card shadow p-3">
+                <h5 class="fw-bold">Categories</h5>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-center">BEACH <span>(2)</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">CHARITY <span>(5)</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">DONATION <span>(8)</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">FOOD AND WATER <span>(7)</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">KIDS IN AFRICA <span>(7)</span></li>
+                </ul>
+
+                <h5 class="mt-4 fw-bold">Recent Gives</h5>
+                <p class="small text-muted">Notice: Test mode is enabled. While in test mode no live donations are processed.</p>
+
+                <!-- Small Gallery -->
+                <div class="row g-2 mt-2">
+                    <div class="col-4"><img src="~/Images/donation-1.jpg" class="img-fluid rounded" alt="Gallery"></div>
+                    <div class="col-4"><img src="~/Images/donation-3.jpg" class="img-fluid rounded" alt="Gallery"></div>
+                    <div class="col-4"><img src="~/Images/donation-5.jpg" class="img-fluid rounded" alt="Gallery"></div>
+                </div>
+                <div class="row g-2 mt-2">
+                    <div class="col-4"><img src="~/Images/donation-4.jpg" class="img-fluid rounded" alt="Gallery"></div>
+                    <div class="col-4"><img src="~/Images/donation-1.jpg" class="img-fluid rounded" alt="Gallery"></div>
+                    <div class="col-4"><img src="~/Images/donation-2.jpg" class="img-fluid rounded" alt="Gallery"></div>
+                </div>
+
+                <!-- Card with Button -->
+                <div class="card shadow text-center p-0" style="width: 18rem; border-radius: 15px; margin-top:10px; overflow: hidden;">
+                    <!-- Card Image -->
+                    <img src="~/Images/donation-5.jpg" class="card-img-top" alt="Happy Kids" style="height:180px; object-fit: cover;">
+
+                    <!-- Card Body -->
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold mb-3">Make Kids Happy</h5>
+                        <a href="#" class="btn btn-outline-warning btn-sm px-4">Get in Touch</a>
+                    </div>
+
+                    <img src="~/Images/donation-2.jpg" class="card-img-top" alt="Happy Kids" style="height:180px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold mb-3">Make Kids Happy</h5>
+                        <a href="#" class="btn btn-outline-warning btn-sm px-4">Get in Touch</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- Summry page -->
+<div class="container my-5" style="margin-top: 350px;">
+    <div class="row">
+        <!-- Left Side Text -->
+        <div class="col-lg-8">
+            <p>
+                Diam volutpat commodo sed egestas egestas fringilla phasellus faucibus scelerisque. Et ligula ullamcorper malesuada proin libero nunc. Quis vel eros donec ac odio tempor Diam volutpat commodo sed egestas egestas fringilla phasellus faucibus scelerisque. Et ligula ullamcorper malesuada proin libero nunc. Quis vel eros donec ac odio tempor. Cursus in hac habitasse platea. Phasellus egestas tellus rutrum tellus pellentesque eu. Non diam phasellus vestibulum lorem sed risus ultricies tristique nulla. Auctor urna nunc id cursus metus aliquam eleifend. Sed turpis tincidunt id aliquet risus feugiat. Commodo elit at imperdiet dui accumsan sit amet.
+                Mauris pharetra et ultrices neque. Risus at ultrices mi tempus imperdiet. Fermentum leo vel orci porta non. Lectus proin nibh nisl condimentum. Proin sagittis nisl rhoncus mattis rhoncus urna neque viverra. Diam maecenas sed enim ut sem viverra aliquet eget sit. Vulputate dignissim suspendisse in est ante in nibh. Purus in mollis nunc sed id semper risus. Id diam maecenas ultricies mi eget mauris pharetra et.
+            </p>
+
+            <h4 class="mt-4 col-1">Challenge</h4>
+            <p>
+                In egestas erat imperdiet sed. Vestibulum lectus mauris ultrices eros. Gravida dictum fusce ut placerat orci nulla pellentesquerae dignissim enim. Enim sed faucibus turpis in eu mi bibendum. Eu ultrices vitae auctor eu augue. Faucibus purus in massa tempor nec feugiat nisl. Sit amet venenatis urna cursus eget nuncrisque viverra mauris. Diam vulputate ut pharetra diam.
+            </p>
+
+            <h4 class="mt-4 col-1">Summary</h4>
+            <p>
+
+                Venenatis lectus magna fringilla urna porttitor rhoncus dolor purus non. Penatibus et magnis dis parturient montes nascetur ridiculus mus mauris. Interdum posuere lorem ipsum dolor. Pharetra magna ac placerat vestibulum lectus mauris ultrices eros in.
+
+                Watch Video
+                Tortor at risus viverra adipiscing at in tellus integer. Quam nulla porttitor massa id neque aliquam vestibulum. Varius duis at consectetur lorem. Gravida quis blandit turpis cursus in. Vel pretium lectus quam id leo in vitae turpis. Nulla pellentesque dignissim enim sit. Blandit libero volutpat sed cras ornare. Erat imperdiet sed euismod nisi porta lorem mollis.
+            </p>
+
+            <blockquote class="blockquote mt-4">
+                <p>There are no secrets to success. It is the result of preparation, hard work, and learning failure.</p>
+                <footer class="blockquote-footer">OLIVER SANDERO</footer>
+            </blockquote>
+        </div>
+
+        <!-- Right Side Image -->
+        <div class="col-lg-4 d-flex align-items-stretch">
+            <img src="~/Images/pencilImg.jpg" class="img-fluid rounded" alt="Right Side Image" style="object-fit: cover; width:100%; height:100%;">
+        </div>
+    </div>
+</div>
+
+@section Scripts{
+            <Partial name="_ValidationScriptsPartial" />
+}
+
+
+<style>
+    .hero-section h1 {
+        text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    }
+
+    .donation-form {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .card {
+        color:orangered;
+    }
+
+    .col-1{
+      color: orangered;
+     }
+
+     .col{
+       color: orangered;
+       font-weight:800;
+       font-family: "Quicksand", sans-serif;
+      }
+
+     .text-muted{
+         /* background-color:black;
+         color:white !important; */
+         /* padding:5px;
+         border-radius:10px; */
+     }
+
+</style>

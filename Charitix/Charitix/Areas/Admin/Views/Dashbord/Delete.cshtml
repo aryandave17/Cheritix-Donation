@@ -1,0 +1,62 @@
+﻿@model Data_Modal.Admin.Adminer
+@{
+    ViewData["Title"] = "Delete Donation Campaign";
+}
+
+<div class="container d-flex justify-content-center align-items-center mt-5">
+    <div class="card shadow-lg border-danger" style="max-width: 600px; width:100%; border-radius:15px;">
+        <div class="card-header bg-danger text-white text-center fs-4 fw-bold">
+            ⚠️ Confirm Delete
+        </div>
+        <div class="card-body">
+            <p class="text-center text-muted mb-4">
+                Are you sure you want to <span class="fw-bold text-danger">delete this campaign</span>?
+                This action <strong>cannot be undone</strong>.
+            </p>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Category:</label>
+                <p class="border p-2 rounded">@Model.Category</p>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Heading:</label>
+                <p class="border p-2 rounded">@Model.Heading</p>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Description:</label>
+                <p class="border p-2 rounded" style="max-height:120px; overflow:auto;">@Model.Description</p>
+            </div>
+
+            <div class="mb-3 text-center">
+                <label class="form-label fw-bold">Image:</label><br />
+                @if (Model.ImageData != null)
+                {
+                    var base64 = Convert.ToBase64String(Model.ImageData);
+                    var imgSrc = String.Format("data:image/png;base64,{0}", base64);
+                    <img src="@imgSrc" alt="Campaign Image" class="img-fluid rounded shadow-sm" style="max-width:300px; max-height:200px; object-fit:cover;" />
+                }
+                else
+                {
+                    <p class="text-muted fst-italic">No image uploaded</p>
+                }
+            </div>
+
+            <div class="row text-center mb-4">
+                <div class="col-md-6">
+                    <strong>Target:</strong> ₹@Model.TargetAmount
+                </div>
+                <div class="col-md-6">
+                    <strong>Raised:</strong> ₹@Model.RaisedAmount
+                </div>
+            </div>
+
+            <form asp-area="Admin" asp-controller="Dashbord" asp-action="Delete" method="post" class="d-flex justify-content-center gap-3">
+                <input type="hidden" asp-for="Id" />
+                <button type="submit" class="btn btn-danger px-4">Yes, Delete</button>
+                <a asp-action="Index" class="btn btn-secondary px-4">Cancel</a>
+            </form>
+        </div>
+    </div>
+</div>

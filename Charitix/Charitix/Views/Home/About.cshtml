@@ -1,0 +1,319 @@
+﻿
+@{
+    ViewData["Title"] = "About Us";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="~/css/Style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+
+</head>
+<body>
+
+<!-- --------------------Hero Section --------------------->
+<section class="hero-section vh-100 d-flex align-items-center justify-content-center text-center"
+         style="background-image: url('@Url.Content("~/Images/pagetitle_about-us.jpg")'); background-size: cover; background-position: center;">
+
+    <div class="text-white">
+            <h1 class="display-3 fw-bold">About Us</h1>
+    </div>
+</section>
+
+
+    <!-- --------------------Section-2--------------------->
+
+    <section class="donation-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Left Side -->
+                <div class="col-md-6">
+                    <h2 style="font-family:'Amatic SC', cursive; font-size:2rem; color:#ffc107;">Safe + Easy Donations</h2>
+                    <h4 style="font-family:'Quicksand', sans-serif; font-size:1.8rem; color:#333;">Helping Today. Helping Tomorrow</h4>
+                    <p style="color:#616161; margin-top:1rem;">
+                        Tellus mauris a diam maecenas sed enim ut sem. Viverra accumsan in nisl nisi scelerisque eu ultrices vitae.
+                        Pellentesque eu tincidunt tortor aliquam. Vel elit scelerisque mauris pellentesque pulvinar pellentesque habitant morbi.
+                        Diam maecenas sed enim ut sem. Aliquet enim tortor at auctor urna.
+                    </p>
+                    <a href="#" class="btn btn-outline-warning mt-3">LEARN MORE</a>
+                </div>
+
+                <!-- Right Side -->
+                <div class="col-md-6 d-flex justify-content-center position-relative">
+                    <img src="~/Images/about-us_01.jpg" alt="Donation Image" class="img-fluid rounded" style="width:100%; height:auto; object-fit:cover;">
+
+                    <!-- Testimonial Card Overlay -->
+                    <div class="testimonial-card position-absolute p-3 bg-white rounded shadow ">
+                        <p style="font-style:italic;">"The best way to not feel hopeless is to get up and do something"</p>
+                        <h6 class="mb-0">Tony Olson</h6>
+                        <span class="text-warning fw-bold">VOLUNTEER</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!----------------------Section-3------------------------>
+
+
+    <section class="cards-section py-5">
+        <div class="container text-center">
+            <div class="row justify-content-center">
+                <!-- Card 1 -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                        <img src="~/Images/icon-box_01.png" class="card-img-top" alt="We Educate">
+                        <div class="card-body">
+                            <h5 class="card-title" style="font-family:'Amatic SC', cursive; font-size:1.8rem;">We Educate</h5>
+                            <p class="card-text" style="font-family:'Quicksand', sans-serif;">We help local nonprofits access the funding, tools, training, and support they need.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                        <img src="~/Images/icon-box_02.png" class="card-img-top" alt="We Educate">
+                        <div class="card-body">
+                            <h5 class="card-title" style="font-family:'Amatic SC', cursive; font-size:1.8rem;">We Help</h5>
+                            <p class="card-text" style="font-family:'Quicksand', sans-serif;">We help local nonprofits access the funding, tools, training, and support they need.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                        <img src="~/Images/icon-box_03.png" class="card-img-top" alt="We Educate">
+                        <div class="card-body">
+                            <h5 class="card-title" style="font-family:'Amatic SC', cursive; font-size:1.8rem;">We Build</h5>
+                            <p class="card-text" style="font-family:'Quicksand', sans-serif;">We help local nonprofits access the funding, tools, training, and support they need.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                        <img src="~/Images/icon-box_04.png" class="card-img-top" alt="We Educate">
+                        <div class="card-body">
+                            <h5 class="card-title" style="font-family:'Amatic SC', cursive; font-size:1.8rem; color:orangered;">We Donate</h5>
+                            <p class="card-text" style="font-family:'Quicksand', sans-serif;">We help local nonprofits access the funding, tools, training, and support they need.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!----------------------Section-4------------------------>
+
+    <section class="stats-section py-5">
+        <div class="container">
+            <div class="row justify-content-center text-center g-4">
+                <!-- Stat 1 -->
+                <div class="col-md-3">
+                    <div class="stat-card p-4 bg-white rounded shadow">
+                        <h2 class="stat-number text-warning">35</h2>
+                        <p class="stat-text">Years of Foundation</p>
+                    </div>
+                </div>
+
+                <!-- Stat 2 -->
+                <div class="col-md-3">
+                    <div class="stat-card p-4 bg-white rounded shadow">
+                        <h2 class="stat-number text-warning">60+</h2>
+                        <p class="stat-text">Monthly Donors</p>
+                    </div>
+                </div>
+
+                <!-- Stat 3 -->
+                <div class="col-md-3">
+                    <div class="stat-card p-4 bg-white rounded shadow">
+                        <h2 class="stat-number text-warning">1.5k</h2>
+                        <p class="stat-text">Incredible Volunteers</p>
+                    </div>
+                </div>
+
+                <!-- Stat 4 -->
+                <div class="col-md-3">
+                    <div class="stat-card p-4 bg-white rounded shadow">
+                        <h2 class="stat-number text-warning">785</h2>
+                        <p class="stat-text">Successful Campaigns</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!----------------------Section-5------------------------>
+
+    <section class="volunteer-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Left Side (Images with overlay) -->
+                <div class="col-md-6 position-relative">
+                    <div class="image-stack">
+                        <img src="~/Images/about-us_03-01.png" alt="Volunteer 1" class="img-small">
+                        @* <img src="~/Images/" alt="Volunteer 2" class="img-medium"> *@
+                        <div class="overlay-card">
+                            <img src="~/Images/donation-5.jpg" alt="Volunteer 3" class="img-overlay">
+                            <div class="overlay-text">
+                                <h4>More than 345,000+</h4>
+                                <p>People Were Helped</p>
+                                <a href="#" class="btn btn-warning btn-sm fw-bold mt-2">Become a Volunteer</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side (Text Content) -->
+                <div class="col-md-6 d-flex flex-column justify-content-center">
+                    <h5 class="text-warning fw-bold" style="font-family:'Amatic SC', cursive;">
+                        Become a Volunteer
+                    </h5>
+                    <h2 class="fw-bold" style="font-family:'Quicksand', sans-serif;">
+                        Become the One Who is Considered a Hero
+                    </h2>
+                    <p style="font-family:'Quicksand', sans-serif; color:#616161;">
+                        Elementum sagittis vitae et leo duis ut diam quam nulla.
+                        Sodales ut etiam sit amet nisl purus in mollis nunc.
+                        Faucibus scelerisque eleifend donec pretium arcu cursus euismod quis viverra.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!----------------------Section-6------------------------>
+
+    <section class="volunteer-team-section py-3">
+        <div class="container-fluid px-4">
+            
+            <h3 class="text-center text-warning mb-2" style="font-family: 'Amatic SC', cursive; font-size: 2.8rem; font-weight:500;">
+                Professional Team
+            </h3>
+            <h2 class="text-center fw-bold mb-4" style="font-family: 'Quicksand', sans-serif; font-size: 2.5rem; color: #333;">
+                Meet Our Volunteer Team
+            </h2>
+
+
+            <div class="volunteer-carousel">
+                <!-- Card 1 -->
+                <div class="volunteer-card">
+                    <img src="~/Images/team_04-540x600.jpg" alt="Bahati Imani" class="volunteer-img">
+                    <h5 class="volunteer-name">Bahati Imani</h5>
+                    <p class="volunteer-role">Volunteer</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="volunteer-card">
+                    <img src="~/Images/team_01-540x600.jpg" alt="John Doe" class="volunteer-img">
+                    <h5 class="volunteer-name">John Doe</h5>
+                    <p class="volunteer-role">Volunteer</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="volunteer-card">
+                    <img src="~/Images/team_03-540x600.jpg" alt="Jane Smith" class="volunteer-img">
+                    <h5 class="volunteer-name">Jane Smith</h5>
+                    <p class="volunteer-role">Volunteer</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="volunteer-card">
+                    <img src="~/Images/team_06-540x600.jpg" alt="Mark Lee" class="volunteer-img">
+                    <h5 class="volunteer-name">Mark Lee</h5>
+                    <p class="volunteer-role">Volunteer</p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="volunteer-card">
+                    <img src="~/Images/team_05-540x600.jpg" alt="Anna Kim" class="volunteer-img">
+                    <h5 class="volunteer-name">Anna Kim</h5>
+                    <p class="volunteer-role">Volunteer</p>
+                </div>
+
+                <div class="volunteer-card">
+                    <img src="~/Images/team_02-540x600.jpg" alt="Anna Kim" class="volunteer-img">
+                    <h5 class="volunteer-name">Anna Kim</h5>
+                    <p class="volunteer-role">Volunteer</p>
+                </div>
+
+                <div class="volunteer-card">
+                    <img src="~/Images/team_02-540x600.jpg" alt="Anna Kim" class="volunteer-img">
+                    <h5 class="volunteer-name">Anna Kim</h5>
+                    <p class="volunteer-role">Volunteer</p>
+                </div>
+
+                <div class="volunteer-card">
+                    <img src="~/Images/team_02-540x600.jpg" alt="Anna Kim" class="volunteer-img">
+                    <h5 class="volunteer-name">Anna Kim</h5>
+                    <p class="volunteer-role">Volunteer</p>
+                </div>
+
+                <div class="volunteer-card">
+                    <img src="~/Images/team_02-540x600.jpg" alt="Anna Kim" class="volunteer-img">
+                    <h5 class="volunteer-name">Anna Kim</h5>
+                    <p class="volunteer-role">Volunteer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!----------------------Section-7------------------------>
+
+    <div class="container-fluid mt-4 px-0">
+        <div class="row g-0">
+            <div class="col-2">
+                <div class="hover-card">
+                    <img src="~/Images/partners_01.png" alt="">
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="hover-card">
+                    <img src="~/Images/partners_02.png" alt="">
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="hover-card">
+                    <img src="~/Images/partners_03.png" alt="">
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="hover-card">
+                    <img src="~/Images/partners_04.png" alt="">
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="hover-card">
+                    <img src="~/Images/partners_05.png" alt="">
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="hover-card">
+                    <img src="~/Images/partners_06.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    @* Section-6 card scroll  *@
+    <script>
+        
+        const carousel = document.querySelector('.volunteer-carousel');
+        let scrollAmount = 0;
+        function autoScroll() {
+            scrollAmount += 1;
+            if (scrollAmount >= carousel.scrollWidth - carousel.clientWidth) scrollAmount = 0;
+            carousel.scrollTo({ left: scrollAmount, behavior: 'smooth' });
+        }
+        setInterval(autoScroll, 50);
+    </script>
+
+
+</body>

@@ -1,0 +1,106 @@
+﻿@model Data_Modal.Contact.ContactForms
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="~/css/Style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+</head>
+<body>
+    <!-- --------------------Contact Hero Section --------------------->
+    <section class="hero-section vh-100 d-flex align-items-center justify-content-center text-center"
+             style="background-image: url('@Url.Content("~/Images/pagetitle_Contacts.jpg")'); background-size: cover; background-position: center;">
+
+        <div class="text-white">
+            <h1 class="display-3 fw-bold">Contact Us</h1>
+        </div>
+    </section>
+
+    <!-- ================= Contact Info Section ================= -->
+    <div class="container my-5">
+        <div class="row align-items-center">
+            <!-- Left side text -->
+            <div class="col-md-6">
+                <h2 class="fw-bold mb-3">Contact Us</h2>
+                <h4 class="text-primary mb-3">Get in Touch</h4>
+                <p class="mb-4">
+                    Quam elementum pulvinar etiam non quam lacus suspendisse.
+                    A scelerisque purus semper eget duis at tellus.
+                    Lobortis scelerisque fermentum dui faucibus in ornare quam viverra orci.
+                </p>
+
+                <div class="mb-3">
+                    <h5 class="fw-bold">Visit us</h5>
+                    <p> Dahisar, MUMBAI , MH 400068, INDIA</p>
+                </div>
+
+                <div class="mb-3">
+                    <h5 class="fw-bold">Mail us</h5>
+                    <p>bighearts.donation@mail.com</p>
+                </div>
+
+                <div>
+                    <h5 class="fw-bold">Call us</h5>
+                    <p>+91 810 480 7431</p>
+                </div>
+            </div>
+
+            <!-- Right side image -->
+            <div class="col-md-6 text-center position-relative">
+                <!-- Main image -->
+                <img src="~/Images/our-mission_03.png" alt="Contact Image"
+                     class="img-fluid rounded shadow mb-4" style="position: relative; z-index: 1;" />
+
+                <!-- Heart image overlap (neeche se) -->
+                <img src="~/Images/contacts_01.png" alt="Heart"
+                     style="width:500px; height:auto;
+                position: absolute;
+                bottom: 90px; 
+                left: 50%;
+                transform: translateX(-50%);
+                z-index: 0;" />
+            </div>
+        </div>
+    </div>
+
+
+    <!----------------------Contact section-2 --------------------->
+    <div class="container mt-5">
+        <h2 class="text-center mb-4">Leave a Reply</h2>
+
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success">@TempData["Success"]</div>
+        }
+
+        <form asp-controller="Home" asp-action="SaveContact" method="post" class="shadow p-4 rounded bg-light">
+            <div class="mb-3">
+                <label asp-for="Name" class="form-label"></label>
+                <input asp-for="Name" class="form-control" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Email" class="form-label"></label>
+                <input asp-for="Email" class="form-control" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Phone" class="form-label"></label>
+                <input asp-for="Phone" class="form-control" />
+                <span asp-validation-for="Phone" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Message" class="form-label"></label>
+                <textarea asp-for="Message" class="form-control" rows="4"></textarea>
+                <span asp-validation-for="Message" class="text-danger"></span>
+            </div>
+            <button type="submit" class="btn btn-primary">Send</button>
+        </form>
+    </div>
+</body>
+</html>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

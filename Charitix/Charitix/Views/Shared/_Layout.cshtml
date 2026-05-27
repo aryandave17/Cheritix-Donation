@@ -1,0 +1,189 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using Charitix.Models
+@inject SignInManager<Users> SignInManager
+@inject UserManager<Users> UserManager
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Charity_ConnectCPMA</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/Charity_ConnectCPMA.styles.css" asp-append-version="true" />
+    <link href="~/css/style.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="~/css/toastr.css" rel="stylesheet" />
+
+</head>
+<body>
+    <header>
+        <nav class="navbar custom-navbar">
+            <div class="container-fluid d-flex justify-content-between align-items-center">
+
+                <!-- Left: Menu Icon -->
+                <button class="btn text-white border-0" id="hamburger">
+                    <i class="fas fa-bars fa-lg"></i>
+                </button>
+
+                <!-- Center: Logo (Image) -->
+                <a class="navbar-brand mx-auto" asp-controller="Home" asp-action="Index">
+                    <img src="~/Images/WR.png" alt="Logo" class="logo-img" height="60" width="55">
+                </a>
+
+                <!-- Right: Auth Links -->
+                <div class="d-flex align-items-center">
+                    @if (SignInManager.IsSignedIn(User))
+                    {
+                        <span class="text-white me-3">Hello, @UserManager.GetUserAsync(User).Result.FullName</span>
+                        <a class="btn btn-sm btn-outline-light" asp-controller="Charitix" asp-action="Logout">Logout</a>
+                    }
+                    else
+                    {
+                        @* <a class="btn btn-sm btn-light me-2" asp-controller="Charitix" asp-action="Login">Login</a>
+                        <a class="btn btn-sm btn-warning" asp-controller="Charitix" asp-action="Register">Register</a> *@
+                    }
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <div class="mobile-menu-content">
+            <!-- Close Button -->
+            <button class="close-btn" id="close-btn">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <!-- Big Heart Logo -->
+            <a class="navbar-brand mx-auto" asp-controller="Home" asp-action="Index">
+                <img src="~/Images/WR.png" alt="Logo" class="logo-img" height="60" width="55">
+            </a>
+
+            <!-- Mobile Links -->
+            @* <div class="mobile-nav-links"> *@
+               
+               
+
+                <!-- Auth Links -->
+                <div class="d-flex  mobile-nav-links">
+                    @if (SignInManager.IsSignedIn(User))
+                    {
+
+                    <a asp-controller="Home" asp-action="Index" class="mobile-nav-link active">Home</a>
+                    <a asp-controller="Home" asp-action="About" class="mobile-nav-link">Pages</a>
+                    <a asp-controller="Home" asp-action="Contact" class="mobile-nav-link">contact</a>
+                        
+
+                        var fullName = UserManager.GetUserAsync(User).Result.FullName;
+                        var firstLetter = !string.IsNullOrEmpty(fullName) ? fullName.Substring(0, 1).ToUpper() : "?";
+
+                        <div class="user-avatar text-white d-flex align-items-center justify-content-center">
+                            @firstLetter
+                        </div>
+                    }
+                    else
+                    {
+                    <div class="auth-buttons mt-3">
+                        <a class="btn btn-sm btn-light me-2" asp-controller="Charitix" asp-action="Login">Login</a>
+                        <a class="btn btn-sm btn-warning" asp-controller="Charitix" asp-action="Register">Register</a>
+                    </div>
+
+                    }
+                    }
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="container-fluid p-0">
+        <main role="main" class="pb-3">
+           
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="footer bg-dark text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row">
+
+                <!-- Left Side -->
+                <div class="col-md-4 mb-4">
+                    <img src="~/Images/WR.png" alt="Logo" style="width:150px;" class="mb-3">
+                    <p class="foo">
+                        We’re curious, passionate, and committed to helping nonprofits learn and grow. Donate now!
+                    </p>
+                    <a href="#" class="btn btn-warning btn-sm fw-bold mt-2">DONATE NOW</a>
+                </div>
+
+                <!-- Contacts -->
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3 foo">Contacts</h5>
+                    <p class="foo">92 Bowery St., NY 10013</p>
+                    <p class="foo">bighearts@mail.com</p>
+                    <p class="foo">+1 800 123 456 789</p>
+                    <div class="d-flex gap-3 mt-2">
+                        <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Nonprofits -->
+                <div class="col-md-2 mb-4">
+                    <h5 class="fw-bold mb-3">Nonprofits</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Nonprofit Resources</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Corporate Giving Resources</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Corporate Gift Cards</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">CSR Made Simple</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Start an Application</a></li>
+                    </ul>
+                </div>
+
+                <!-- Donors -->
+                <div class="col-md-2 mb-4">
+                    <h5 class="fw-bold mb-3">Donors</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Give or Redeem Gift Cards</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Donate in Honor</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Project of the Month Club</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Start a Fundraiser</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Donor Resources</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom -->
+            <div class="text-center border-top pt-3 mt-3">
+                &copy; 2025 - Charity_ConnectCPMA -
+                <a asp-area="" asp-controller="Home" asp-action="Privacy" class="text-white text-decoration-none">Privacy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000, 
+            once: true      
+        });
+    </script>
+
+
+
+    @await RenderSectionAsync("Scripts", required: false)
+    <partial name="_Notification" />
+</body>
+</html>
